@@ -16,3 +16,11 @@ guardaria R$ 12,50?
 
 3. Qual é a diferença entre lançar uma exceção com raise e tratá-la com try/except ?
 Por que evitar um except sem tipo?
+
+# Python II
+1. O que o @dataclass gera para você, e por que validar os dados no __post_init__ ?
+
+2. Qual é a diferença entre um módulo e um pacote em Python, e o que faz from
+gastos.modelos import Gasto ?
+
+3. Você precisa revisar um PR num código que nunca viu. Como começa?
