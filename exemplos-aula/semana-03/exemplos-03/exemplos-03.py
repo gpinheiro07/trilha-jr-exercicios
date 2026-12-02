@@ -107,6 +107,7 @@ try:
 except ValueError as e:
      print(e)
 
-# Módulos e pacotes (exemplo main.py)
+# Módulos e pacotes e tipo date (exemplo main.py)
 
-# Como ler código (exemplo de algum código do git hub)
+# Como ler código
+#https://github.com/ndleah/python-mini-project/blob/main/Color_Game/main.py
