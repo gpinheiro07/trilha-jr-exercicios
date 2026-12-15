@@ -1,19 +1,20 @@
-import argparse
-
-
 def formatar_reais(valor_centavos: int) -> str:
     reais, centavos = divmod(valor_centavos, 100)
-    return f"R$ {reais}, {centavos:02d}"
+    return f"R$ {reais},{centavos:02d}"
+
+
+def ler_inteiro(pergunta: str) -> int:
+    while True:
+        texto = input(pergunta).strip()
+        if texto.isdigit():
+            return int(texto)
+        print(f"Valor inválido: {texto}. Digite só números.")
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Divide um gasto entre pessoas")
-    parser.add_argument("valor_centavos", type=int, help="valor total em centavos")
-    parser.add_argument("--pessoas", type=int, default=1, help="quantas pessoas dividem; padrão: 1")
-    args = parser.parse_args()
-    por_pessoa = args.valor_centavos // args.pessoas
-    print(f"{formatar_reais(por_pessoa)} por pessoa")
-
+    valor_centavos = ler_inteiro("Valor em centavos: ")
+    pessoas = ler_inteiro("Número de pessoas: ")
+    print(f"{formatar_reais(valor_centavos // pessoas)} por pessoa")
 
 if __name__ == "__main__":
     main()
